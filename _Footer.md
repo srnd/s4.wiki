@@ -1,0 +1,1 @@
+[StudentRND](https://studentrnd.org) &bull; [Open Source](https://github.com/studentrnd)
